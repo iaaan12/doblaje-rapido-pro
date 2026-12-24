@@ -1,6 +1,10 @@
+![Doblaje Rápido Pro](.github/cover.webp)
+
 # Doblaje Rápido Pro
 
-Workbench personal para crear y administrar proyectos de ElevenLabs Dubbing v1 con el gateway configurado en `app/gateway.mjs`.
+Una mesa de trabajo para doblar videos con ElevenLabs: subís varios, elegís los idiomas y la cola se encarga del resto.
+
+**[Probar la demo](https://doblaje-rapido-pro.vercel.app/?demo=1)**, sin gastar créditos.
 
 ## Incluye
 
